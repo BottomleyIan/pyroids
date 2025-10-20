@@ -37,7 +37,7 @@ def main():
             for s in shots:
                 if a.colliding(s):
                     s.kill()
-                    a.kill()
+                    a.split()
             if player.colliding(a):
                 print("Game over!")
                 sys.exit()
